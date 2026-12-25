@@ -1,0 +1,8 @@
+- [x] Get classic percentage working
+- [ ] Get platformer timer working
+- [ ] Add decimal setting setting
+- [ ] Add time-based percentage
+    - The percentage will go by "time gone by / level time"
+- [ ] Add startpos/practice mode percentage
+    - e.g., "69-100%"
+- [ ] Add miliseconds for platformer formatting

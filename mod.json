@@ -1,0 +1,27 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"mac": "2.2091"
+	},
+	"id": "katniny.better-percent",
+	"name": "better-percent",
+	"version": "v1.0.0",
+	"developer": "katniny",
+	"description": "A better way to customize your percentage.",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	},
+	"settings": {
+		"classic-percentage": {
+			"type": "title",
+			"name": "Classic Percentage"
+		},
+		"decimal-points": {
+			"name": "Decimal Points",
+			"description": "How many decimal points the percentage should show (e.g., 5.59%)",
+			"type": "int",
+			"default": 0
+		}
+	}
+}
